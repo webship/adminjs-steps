@@ -1,6 +1,6 @@
 {
   "name": "@webship-js/adminjs-steps",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Cucumber step definitions for admin panels made with the Node.js admin panel AdminJS, a pack for webship-js (Playwright and Cucumber): the login page and the account menu, the sidebar, resource lists (search, filters, sort, pagination, row selection and bulk delete), creating, editing, showing and deleting a record, reference pickers, custom record actions with their confirmation, the dashboard and the notices, all waited on through the admin's own signals. What a scenario makes is removed at its end.",
   "main": "tests/step-definitions/admin-helpers.js",
   "files": [
