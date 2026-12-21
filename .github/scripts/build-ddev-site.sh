@@ -111,8 +111,8 @@ ddev config --project-type=generic --webserver-type=generic --docroot="" --proje
 cat > .ddev/admin-serve.sh <<'SERVE'
 #!/usr/bin/env bash
 # Serves the admin on port 3000 in production mode, with the data in data/.
-# It waits for the packages rather than fail.
-cd /var/www/html && [ -d node_modules/adminjs ] || { sleep 5; exit 1; }
+# It waits for all the packages (npm ci writes node_modules/.package-lock.json last) rather than fail.
+cd /var/www/html && [ -f node_modules/.package-lock.json ] || { sleep 5; exit 1; }
 export NODE_ENV=production PORT=3000 DATA=/var/www/html/data
 exec node server.mjs
 SERVE
