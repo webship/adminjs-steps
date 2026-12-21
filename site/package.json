@@ -1,0 +1,24 @@
+{
+  "name": "webship-test-library-admin",
+  "private": true,
+  "version": "1.0.0",
+  "description": "The test app of @webship-js/adminjs-steps: a small library admin made with AdminJS 7 and its Express plugin.",
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "NODE_ENV=production node server.mjs",
+    "counts": "node bin/counts.mjs"
+  },
+  "engines": {
+    "node": ">= 24.0"
+  },
+  "dependencies": {
+    "@adminjs/express": "6.1.1",
+    "adminjs": "7.8.17",
+    "express": "4.22.3",
+    "express-formidable": "1.2.0",
+    "express-session": "1.19.0",
+    "tslib": "2.9.1"
+  },
+  "license": "MIT"
+}
