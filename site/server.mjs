@@ -214,6 +214,14 @@ app.get('/', (req, res) => res.type('html').send(`<!DOCTYPE html>
 <body><main><h1>Webship test library</h1><p><a href="${admin.options.rootPath}">Open the admin</a></p></main></body></html>`));
 app.get('/favicon.ico', (req, res) => res.status(204).end());
 app.get('/health', (req, res) => res.json({ status: 'ok' }));
+// The admin's pages link a web font from a hosted font service; the test app calls no outside service, and a page that
+// waits for one is slow or stuck on a machine with a poor network. The pages fall back to the system fonts.
+const HOSTED_FONT = /\s*<link rel="stylesheet" href="https:\/\/fonts\.googleapis\.com\/[^"]*" type="text\/css">/g;
+app.use(admin.options.rootPath, (req, res, next) => {
+  const send = res.send.bind(res);
+  res.send = (body) => send(typeof body === 'string' ? body.replace(HOSTED_FONT, '') : body);
+  next();
+});
 app.use(admin.options.rootPath, router);
 app.listen(PORT, () => {
   console.log(`The admin listens on port ${PORT} at ${admin.options.rootPath} (data in ${DATA}).`);

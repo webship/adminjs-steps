@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.1 (2026-12-21)
+
+- The test app no longer loads a web font from a hosted service: the admin's pages fall back to the system fonts,
+  and a page never waits for an outside server (#5).
+- The DDEV build starts the test app only once all its packages are installed (#3).
+
 ## 2.0.0 (2026-12-21)
 
 - First release: step definitions for admin panels made with AdminJS 7.x: the sign-in of the authenticated router and
