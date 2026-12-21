@@ -1,0 +1,27 @@
+{
+  "categories": [
+    { "id": 1, "name": "Fiction", "description": "Novels and short stories." },
+    { "id": 2, "name": "History", "description": "Books about the past." },
+    { "id": 3, "name": "Science", "description": "Books about how the world works." }
+  ],
+  "authors": [
+    { "id": 1, "name": "Ada Brightwater", "email": "ada.brightwater@example.com", "bio": "Writes about stars and seas." },
+    { "id": 2, "name": "Basil Fernwood", "email": "basil.fernwood@example.com", "bio": "Historian of old harbours." },
+    { "id": 3, "name": "Clara Stonebridge", "email": "clara.stonebridge@example.com", "bio": "Short stories and one long novel." },
+    { "id": 4, "name": "Dmitri Holloway", "email": "dmitri.holloway@example.com", "bio": "Explains physics to children." }
+  ],
+  "books": [
+    { "id": 1, "title": "The Lantern Keeper", "authorId": 3, "categoryId": 1, "status": "published", "pages": 312, "summary": "A keeper of a lighthouse finds a letter." },
+    { "id": 2, "title": "Harbours of the North", "authorId": 2, "categoryId": 2, "status": "published", "pages": 428, "summary": "Ten harbours and the people who built them." },
+    { "id": 3, "title": "Small Stars", "authorId": 1, "categoryId": 3, "status": "published", "pages": 196, "summary": "Why some stars are small and stay small." },
+    { "id": 4, "title": "Salt and Iron", "authorId": 2, "categoryId": 2, "status": "draft", "pages": 280, "summary": "The trade that shaped a coast." },
+    { "id": 5, "title": "The Quiet Orchard", "authorId": 3, "categoryId": 1, "status": "published", "pages": 254, "summary": "Three summers in an orchard." },
+    { "id": 6, "title": "Waves for Beginners", "authorId": 4, "categoryId": 3, "status": "draft", "pages": 132, "summary": "Sound, light and water waves." },
+    { "id": 7, "title": "A Map of Tides", "authorId": 1, "categoryId": 3, "status": "published", "pages": 220, "summary": "How the moon moves the sea." },
+    { "id": 8, "title": "Winter Letters", "authorId": 3, "categoryId": 1, "status": "draft", "pages": 168, "summary": "Letters between two friends." },
+    { "id": 9, "title": "The Clockmaker's Year", "authorId": 2, "categoryId": 2, "status": "published", "pages": 344, "summary": "A year in a town of clockmakers." },
+    { "id": 10, "title": "Atoms at Play", "authorId": 4, "categoryId": 3, "status": "published", "pages": 188, "summary": "What the smallest things do all day." },
+    { "id": 11, "title": "Paper Boats", "authorId": 3, "categoryId": 1, "status": "published", "pages": 142, "summary": "Stories for a rainy afternoon." },
+    { "id": 12, "title": "The Long Road South", "authorId": 2, "categoryId": 2, "status": "published", "pages": 396, "summary": "Travellers on an old road." }
+  ]
+}

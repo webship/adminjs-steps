@@ -1,0 +1,26 @@
+{
+  "description": "The named selectors of @webship-js/adminjs-steps: the hooks the admin panel itself puts in its pages (data-css and data-testid). A project may set any of these names to its own selector in worldParameters.selectors.css; the project's own names win.",
+  "css": {
+    "admin app": "[data-css=\"app-content\"]",
+    "admin sidebar": "[data-css=\"sidebar\"]",
+    "admin sidebar toggle": "[data-css=\"topbar\"] > section:first-child",
+    "admin account": "[data-css=\"logged-in\"]",
+    "admin login form": "form[action$=\"/login\"]",
+    "admin notice": "[data-testid=\"notice-wrapper\"]",
+    "admin action header": "[data-css$=\"-action-header\"]",
+    "admin list count": "[data-css$=\"-list-action-header\"] h2 span",
+    "admin table": "table[data-css$=\"-table\"]",
+    "admin table row": "tbody tr[data-id]",
+    "admin row check box": "td:first-child input[type=\"checkbox\"] + a",
+    "admin row actions": "[data-testid=\"actions-dropdown\"]",
+    "admin selection": "caption",
+    "admin filter button": "[data-css$=\"-filter-button\"]",
+    "admin filter drawer": "form[data-css$=\"-filter-drawer\"]",
+    "admin filter close": "[data-css$=\"-filter-drawer-content\"] > section:first-child > button",
+    "admin edit field": "[data-testid^=\"property-edit-\"]",
+    "admin filter field": "[data-testid^=\"property-filter-\"]",
+    "admin show field": "[data-testid^=\"property-show-\"]",
+    "admin confirmation": "section:has(> label):has(> h5):has(button)",
+    "admin dashboard": "[data-css=\"app-content\"]"
+  }
+}
