@@ -208,7 +208,10 @@ const router = AdminJSExpress.buildAuthenticatedRouter(admin, {
 // The Express plugin's router bundles the components of the admin (admin.initialize()) when it is built.
 const app = express();
 app.set('trust proxy', 1);
-app.get('/', (req, res) => res.redirect('/admin'));
+// The home page: a link to the admin, so a project's first check of its home page (the webship-js scaffold's) passes.
+app.get('/', (req, res) => res.type('html').send(`<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Webship test library</title></head>
+<body><main><h1>Webship test library</h1><p><a href="${admin.options.rootPath}">Open the admin</a></p></main></body></html>`));
 app.get('/favicon.ico', (req, res) => res.status(204).end());
 app.get('/health', (req, res) => res.json({ status: 'ok' }));
 app.use(admin.options.rootPath, router);
